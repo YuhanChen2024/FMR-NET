@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔥🔥 FMR-Net: A Fast Multi-scale Residual Network for Low-light Image Enhancement
+# 🔥🔥 [MMS 2024] FMR-Net: A Fast Multi-scale Residual Network for Low-light Image Enhancement
 
 **Yuhan Chen · Ge Zhu · Xianquan Wang · Yuhuai Shen**
 
